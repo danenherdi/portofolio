@@ -86,4 +86,4 @@ src/
 To add a new project, experience, or skill, simply create a new Markdown (`.md`) file in the corresponding `src/content/` directory. Astro will automatically parse the frontmatter to validate data types and render it on the page.
 
 ---
-&copy; 2026 Danendra Herdiansyah. Designed & Built with Astro.
+&copy; 2027 Danendra Herdiansyah. Designed & Built with Astro.
